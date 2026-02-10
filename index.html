@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">DELICIOUS FOOD <span>ITEMS</span>
+    <span>delight in every bite</span></div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HOME SECTION -->
+<section id="home" class="home">
+    <div class="slider">
+        <div class="slides">
+            <img src="https://www.lekhafoods.com/media/202191/paneer-tikka.jpg" alt="">
+            <img src="https://sapanarestaurant.com/wp-content/uploads/2019/11/authentic-chicken-biryani-900x601.jpg" alt="">
+            <img src="https://lesrecettes.org/wp-content/uploads/2022/07/What-are-desert-meals-1170x875.jpg" alt="">
+        </div>
+    </div>
+    <h1 class="main-heading">Delicious Food Awaits You 🍕</h1>
+</section>
+
+<!-- CATEGORIES SECTION -->
+<section id="categories">
+    <h2 class="section-title">Food Categories</h2>
+
+    <div class="filter-buttons">
+        <button onclick="filterItems('all')" class="active">All</button>
+        <button onclick="filterItems('veg')">Veg</button>
+        <button onclick="filterItems('nonveg')">Non-Veg</button>
+        <button onclick="filterItems('dessert')">Desserts</button>
+    </div>
+
+    <div class="food-container">
+
+        <!-- Veg -->
+        <div class="food-card veg">
+            <img src="https://www.lekhafoods.com/media/202191/paneer-tikka.jpg">
+            <h3>Paneer Tikka</h3>
+            <p>₹180 • ⭐⭐⭐⭐☆</p>
+        </div>
+
+        <div class="food-card veg">
+            <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2020/12/paneer-butter-masala-recipe.jpg">
+            <h3>paneer butter paneer-butter-masala</h3>
+            <p>₹150 • ⭐⭐⭐⭐⭐</p>
+        </div>
+
+        <div class="food-card veg">
+            <img src="https://4.bp.blogspot.com/-lRs29vIhqf0/WK0t7Dp91xI/AAAAAAAAC0Y/BAS5MfDgITgwJgPs3njT3AFsaWFmCg9eQCLcB/s1600/mushroom%2Bmasala%2Brecipe.JPG">
+            <h3>Mushroom</h3>
+            <p>₹90 • ⭐⭐⭐⭐☆</p>
+        </div>
+
+        <!-- Non-Veg -->
+        <div class="food-card nonveg">
+            <img src="http://www.flavorquotient.com/wp-content/uploads/2020/04/Chicken-Tikka-FQ-4-1-of-1.jpg">
+            <h3>Chicken tikka</h3>
+            <p>₹220 • ⭐⭐⭐⭐⭐</p>
+        </div>
+
+        <div class="food-card nonveg">
+            <img src=" https://sapanarestaurant.com/wp-content/uploads/2019/11/authentic-chicken-biryani-900x601.jpg">
+            <h3>Chicken Biryani</h3>
+            <p>₹250 • ⭐⭐⭐⭐⭐</p>
+        </div>
+
+        <div class="food-card nonveg">
+            <img src="https://images.ctfassets.net/3s5io6mnxfqz/2QfgYEh5BLQWthT7xtaDZy/183fe36789674eb44ebd64ecc111a7c1/AdobeStock_242313610.jpeg?w=1920">
+           
+            <h3>Grilled Chicken</h3>
+            <p>₹300 • ⭐⭐⭐⭐☆</p>
+        </div>
+
+        <!-- Dessert -->
+        <div class="food-card dessert">
+            <img src="https://lesrecettes.org/wp-content/uploads/2022/07/What-are-desert-meals-1170x875.jpg">
+            <h3>Chocolate Cake</h3>
+            <p>₹120 • ⭐⭐⭐⭐⭐</p>
+        </div>
+
+        <div class="food-card dessert">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.cHkB6b6bfsrbCGDI1rZ8igHaE8?pid=Api&P=0&h=180">
+            <h3>Ice Cream</h3>
+            <p>₹80 • ⭐⭐⭐⭐☆</p>
+        </div>
+
+        <div class="food-card dessert">
+            <img src="https://insanelygoodrecipes.com/wp-content/uploads/2021/01/White-Chocolate-Oreo-Cookie-Balls.png">
+            <h3>Brownie</h3>
+            <p>₹90 • ⭐⭐⭐⭐⭐</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <h2 class="section-title">About Us</h2>
+    <p>
+        We love food as much as you do!  <p>  "LIFE IS TOO SHORT TO EAT BAD FOOD"</p>
+      
+       <p> from our kitchen to your heart</p>
+
+    </p>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="reviews">
+    <h2 class="section-title">Customer Reviews</h2>
+
+    <div class="review-box">
+        <p>“Amazing UI! Loved the food categorization.” - ⭐⭐⭐⭐⭐</p>
+    </div>
+
+    <div class="review-box">
+        <p>“Very attractive and user-friendly!” - ⭐⭐⭐⭐☆</p>
+    </div>
+
+     <div class="review-box">
+        <p>“Very delicious and reasonable!” - ⭐⭐⭐⭐☆</p>
+    </div>
+
+    <div class="review-box">
+        <p>“Very tasty and want to order next time too...!” - ⭐⭐⭐⭐☆</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <p>Email: food_items@foodplanner.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
